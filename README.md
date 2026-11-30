@@ -9,4 +9,4 @@ The Control Points environment is similar to the board game risk. You have units
 The Q-Learning Agent is a simple dynamic programming implementation. No imports for pre-built agents were used and the scope of this project is quite small, so it's written for this specific environment.  
 
 # LLM Usage
-A LLM was used (You.com as it is free under my university) to create and edit the initial environment and agent. It was passed specific instructions on how most features should be formatted. It did alright, but there were quite a few errors that it could not correct. I ended up doing a lot of bug-fixing and smaller edits myself.  
+A LLM was used (You.com as it was free under my university) to create and edit the initial environment and agent. It was passed specific instructions on how most features should be formatted. It did alright, but there were quite a few errors that it could not correct. I ended up doing a lot of bug-fixing and smaller edits myself.  
